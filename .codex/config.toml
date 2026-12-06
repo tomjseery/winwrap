@@ -1,31 +1,12 @@
-# BEGIN repo-declared agent capabilities
-[marketplaces.tj-agents]
+[marketplaces.tjentic]
 source_type = "git"
-source = "https://github.com/tj-agents/marketplace.git"
-sparse_paths = [".agents/plugins", ".claude-plugin", "plugins"]
+source = "https://github.com/tjentic/marketplace.git"
 
-[plugins."agent-store@tj-agents"]
+[plugins."cpp@tjentic"]
 enabled = true
 
-[plugins."base@tj-agents"]
+[plugins."design@tjentic"]
 enabled = true
 
-[plugins."cpp@tj-agents"]
+[plugins."dev@tjentic"]
 enabled = true
-
-[plugins."engineering@tj-agents"]
-enabled = true
-
-[plugins."machine@tj-agents"]
-enabled = true
-
-[plugins."msvc@tj-agents"]
-enabled = true
-
-[plugins."win32@tj-agents"]
-enabled = true
-
-[plugins."workflow@tj-agents"]
-enabled = true
-
-# END repo-declared agent capabilities
